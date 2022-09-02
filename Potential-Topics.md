@@ -1,0 +1,8 @@
+# First Topic
+>  I want to find the gaps in an endpoint protection product (either Microsoft or another endpoint protection). These gaps will include GRC, malware detection, and other areas of endpoint protection. I will want to make my own network infrastructure to do these tests. For the malware tests I will want to follow specific methodologies and be thorough in my tests. I will also want to do a deepdive on what the competitor endpoint protection does and make sure that I am proficient in the product before the tests. Then once I have all of my data I will give a report of the gaps and information to Carbon Black to use as a resource for their demos when someone mentions that they are interested/use that certain product. 
+
+# Second Topic
+> Work with VMware/Carbon Black to create compliance training or resource for different types of compliances specific to the company (ones they keep getting asked about and don’t know) NSX (part of VMware) works with compliance (HIPAA and PCI). VMware works with PCI DSS, HIPAA, SOC, GDPR, FEDRAMP, SOC, CJIS, DISA, STIG, and more. One of my colleagues, Naomi said the team gets compliance questions and they are in the gray about compliance.
+
+# Third Topic
+> Do a complete analysis of the impact of compliance (especially security) on the operations of a business. This will be a more research-based product and requires either working with a company or finding open source data online that I can use as a model. The end goal will be to have a final resource with clear data that shows the impact of compliance on all different types of businesses ranging from small tech companies to a local restaurant. 
