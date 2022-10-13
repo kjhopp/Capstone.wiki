@@ -8,6 +8,12 @@
   * Firewall & network protection
   * App & browser control
   * Device Security
+* Run a malware scan manually
+  * You can scan a specific file or folder for malware
+* There are quick and advanced scans
+  * The advanced scan can be customized, you can do a full scan or do a a Microsoft Defender Offline scan
+
+source: [Microsoft Support](https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963)
 
 # Microsoft Defender for Endpoint
 
