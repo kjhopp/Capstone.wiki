@@ -6,6 +6,7 @@
 * Configure test policies, one with detection and another with prevention
 
 ## Create Testing Results Spreadsheet
+* Located in my Capstone folder on Google Drive
 
 ## Description of Specific Attack
 * Link to attack
