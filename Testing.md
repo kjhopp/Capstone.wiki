@@ -13,6 +13,31 @@
 * Reference
 * Brief Description of what the attack does
 
+## Endpoint Detection Testing Phase 1 - Single Endpoint
+* Initial Access
+  * Phishing
+* Execution
+  * Execute the file
+* Discovery
+  * Emulate commands being run
+* Local Privilege Escalation
+  * Process injection and pip impersonation
+* Crendenital Access
+  * Dump credentials
+
+# Endpoint Detection Testing Phase 2
+* Lateral Movement
+  * Remote Service Execution
+* Process Injection
+  * Migrate Process
+* Domain Credential Access
+  * Unusual access to the domain controller
+* Defense Evasion
+  * Simulate clearing Windows logs
+* Impact
+  * Lock systems
+
+
 ## Testing: Visibility and Detection
 ### Scenario: Your organization is targeted by a large phishing campaign
 * Want to see if you can tell who has opened up the malicious attachment since an EDR solution should detect every time a file was accessed and by who and should show a process tree.
