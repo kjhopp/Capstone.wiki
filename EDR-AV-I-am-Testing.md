@@ -27,6 +27,8 @@ source: [Microsoft Support](https://support.microsoft.com/en-us/windows/stay-pro
   * Endpoint behavioral sensors -- embedded within Windows 10 the sensors collect behavioral signals from the OS and then send them to the cloud instances of the Microsoft Defender for Endpoint.
   * Cloud Security Analytics
   * Threat Intelligence
+* Deployment
+  * [Microsoft's resource for deployment](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/production-deployment?view=o365-worldwide)
 * [Training for Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/microsoft-365/security/defender/?view=o365-worldwide)
 
 
