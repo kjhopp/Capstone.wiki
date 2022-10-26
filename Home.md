@@ -1,7 +1,14 @@
 Welcome to the Capstone wiki!
 
 # Capstone Design 1
+* [Potential Topics](https://github.com/kjhopp/Capstone/wiki/Potential-Topics)
+* [Mind Map](https://github.com/kjhopp/Capstone/wiki/Mind-Map)
+* [Environment](https://github.com/kjhopp/Capstone/wiki/Environment)
+* [AV/EDR I Am Testing](https://github.com/kjhopp/Capstone/wiki/EDR-AV-I-am-Testing)
+* [Testing](https://github.com/kjhopp/Capstone/wiki/Testing)
+* [Resources](https://github.com/kjhopp/Capstone/wiki/Resources)
 
 # Capstone Design 2
+
 
 
