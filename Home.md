@@ -10,5 +10,5 @@ Welcome to the Capstone wiki!
 
 # Capstone Design 2
 * [Project](https://github.com/users/kjhopp/projects/1)
-
+* [Test Malware](https://github.com/kjhopp/Capstone/wiki/Test-Malware)
 
