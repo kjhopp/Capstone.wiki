@@ -15,5 +15,5 @@ Welcome to the Capstone wiki!
 * Microsoft Defender for Endpoint
 * Carbon Black 
 * Relevant NIST and Compliance
-* Resources
-* Next Steps
+* [Resources](https://github.com/kjhopp/Capstone/wiki/Resources)
+* [Next Steps](https://github.com/kjhopp/Capstone/wiki/Next-Steps)
