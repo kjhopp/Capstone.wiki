@@ -7,6 +7,7 @@
 * What test environment are we deploying this?
 
 Deliverables: 
+1. 
 
 ## Test Planning
 * Where in the tool are we looking for the malware?
@@ -14,19 +15,22 @@ Deliverables:
 * What are the limitations of testing?
 
 Deliverables:
+1. 
 
 ## Deploy Malware 
 *  
 
 Deliverables: 
+1. 
 
 ## Document Output
 * Was the malware detected?
 * What did the alert look like?
 * How long after the malware was executed was the EDR able to detect it?
-* 
+* What information was the tool able to gather?
 
 Deliverables:
+1. 
 
 # Situation-Specific Testing
 
