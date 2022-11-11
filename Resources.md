@@ -32,3 +32,12 @@
 
 # [Managing endpoints, the weakest link in the security chain](https://www.sciencedirect.com/science/article/pii/S1353485820300933)
 > Looks into why we need endpoint protection and what other helpful security measures could be put in place as well as endpoint protection
+
+***
+
+# [STLC (Software Testing Life Cycle) Phases, Entry, Exit Criteria](https://www.guru99.com/software-testing-life-cycle.html)
+> Description
+
+***
+# [Guide to Malware IncidentPrevention and Handling forDesktops and Laptops](https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-83r1.pdf)
+> A NIST 800-83 document that details how to prevent malware. It goes into great detail about vulnerability management, the importance of AV, and the prevention and response to malware as it relates to NIST 800-83.
