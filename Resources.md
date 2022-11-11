@@ -73,3 +73,6 @@
 *** 
 # [Introduction to Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/training/modules/m365-introduction-defender-endpoint/)
 > Description
+
+*** 
+# [Carbon Black NIST 800-53 Documentation](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/docs/vmwcb-solution-brief-nist-special-publication-800-53.pdf)
