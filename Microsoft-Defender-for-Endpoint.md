@@ -14,6 +14,10 @@
 * Alert page has alert title, affected assets, alert story and the details panel
 * The ATP alert categories are now the same as [MITRE ATT&CK Framework Tactics](https://attack.mitre.org/tactics/enterprise/)
 * These alerts have the alert category which shows the kill chain stage with that specific alert
+* It will show alerts like this: 
+* ![image](https://user-images.githubusercontent.com/56058382/201430467-90deb6ba-4b5f-42d8-98d5-5c7cec3658d5.png)
+* You can also take action from this alert page from that certain alert
+* Can change what you are alerted on based on severity or specific devices on a network
 
 ## Automated Investigation and Remediation
 
