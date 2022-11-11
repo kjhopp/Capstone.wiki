@@ -6,6 +6,9 @@
 * Open Alert Page -- shows recommended actions, description, severity, alert context and the status of the alert
 * There also is a process tree that shows each step in the incident
 * You can find more information about the specific file and any incidents relating to specific files on your organization
+* Incidents queue shows any incidents that were flagged on any device in the network and it helps prioritize all alerts
+* All incidents are named in plain English to give you a breakdown of what occurred -- malicious or non-malicious
+* There are MITRE ATT&CK techniques in the device timeline that will break down techniques used such as lateral tool transfer and will link to documentation on that specific Mitre technique
 
 ## Alert Handling
 
