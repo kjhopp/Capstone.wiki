@@ -39,5 +39,36 @@
 > Description
 
 ***
-# [Guide to Malware IncidentPrevention and Handling forDesktops and Laptops](https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-83r1.pdf)
+# [Guide to Malware IncidentPrevention and Handling for Desktops and Laptops](https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-83r1.pdf)
 > A NIST 800-83 document that details how to prevent malware. It goes into great detail about vulnerability management, the importance of AV, and the prevention and response to malware as it relates to NIST 800-83.
+
+*** 
+# [Next-Gnereation Anti-Malware Testing for Dummies](https://i.crn.com/sites/default/files/ckfinderimages/userfiles/images/crn/custom/Cylance_LC_Next-Gen_Anti-Malware_Testing_for_Dummies_Book.pdf)
+> Description
+
+*** 
+# [How We Collect Malware for Hands-On Antivirus Testing](https://www.pcmag.com/about/how-we-collect-malware-for-hands-on-antivirus-testing)
+> Description
+
+*** 
+# [ytisf Github Page] (https://github.com/ytisf/theZoo/tree/master/malware/Source/Original)
+> Description
+
+***
+# [WICAR.org](https://www.wicar.org/test-malware.html)
+> Description
+
+*** 
+# [VMware Carbon Black Cloud Endpoint Standard SKills 2022](https://www.vmware.com/learning/certification/cb-endpoint-standard-skills.html)
+> Resource for certification for Endpoint Standard
+
+***
+# [Overview of Carbon Black Endpoint Standard](https://www.vmware.com/products/carbon-black-cloud-endpoint.html)
+> Description
+
+*** 
+# [Become a Microsoft Defender for Endpoint Ninja](https://techcommunity.microsoft.com/t5/microsoft-defender-for-endpoint/become-a-microsoft-defender-for-endpoint-ninja/ba-p/1515647#_Toc45281201)
+> Description
+
+*** 
+# [Introduction to Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/training/modules/m365-introduction-defender-endpoint/)
