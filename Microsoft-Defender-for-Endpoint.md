@@ -12,4 +12,4 @@
 
 ## Next-Generation Protection
 
-## APIs
+## Query Language and API
