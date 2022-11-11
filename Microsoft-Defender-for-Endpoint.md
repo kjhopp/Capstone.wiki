@@ -11,6 +11,9 @@
 * There are MITRE ATT&CK techniques in the device timeline that will break down techniques used such as lateral tool transfer and will link to documentation on that specific Mitre technique
 
 ## Alert Handling
+* Alert page has alert title, affected assets, alert story and the details panel
+* The ATP alert categories are now the same as [MITRE ATT&CK Framework Tactics](https://attack.mitre.org/tactics/enterprise/)
+* These alerts have the alert category which shows the kill chain stage with that specific alert
 
 ## Automated Investigation and Remediation
 
