@@ -28,6 +28,5 @@
 * Employ zero trust
 * NIST also recommends that you always have an AV or EDR running and updated and ensure that it can scan USB and emails
 
-# NIST 800-53
-> Carbon Black documentation for their customers who need or want to utilize this framework
+# NIST 800-53 - Carbon Black documentation for their customers who need or want to utilize this framework
 > [RESOURCE](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/docs/vmwcb-solution-brief-nist-special-publication-800-53.pdf)
