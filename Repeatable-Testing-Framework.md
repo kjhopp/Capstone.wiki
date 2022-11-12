@@ -22,4 +22,17 @@
 
 # Situation-Specific Testing
 
-## 
+## Basic Information
+* Description of scenario
+* Requirements of situation
+
+## Test Planning
+* Which endpoints can be tested in this situation?
+* Step-by-step instructions on how to emulate the scenario
+* Are all services related to the scenario or event installed on specific endpoints?
+
+## Document Output
+* Was the malicious activity detected?
+* What did the alert look like?
+* How long after the event occurred was the EDR or AV able to detect it?
+* What information was the tool able to gather?
