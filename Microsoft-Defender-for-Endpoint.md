@@ -45,6 +45,3 @@
 * Can also look into TaskManager or Powershell to see if Microsoft Defender Antivirus is working (`Get-Process`
 * Different types of file threats: no file activity performed, indirect file activity, files required to operate
 * Microsoft Defender for Endpoint claims they protect against new and emerging threats
-
-## Query Language and API
-* 
