@@ -40,6 +40,11 @@
 * [Tagging Documentation](https://techcommunity.microsoft.com/t5/microsoft-defender-for-endpoint/how-to-use-tagging-effectively-part-1/ba-p/1964058)
 
 ## Next-Generation Protection
-
+* Microsoft Defender Antivirus is automatically installed on all endpoints with Windows 10 or newer, Windows Server 2022, Windows Server 2019, Windows Server 2016, Windows Server version 1803
+* You can view the protection status with the Powershell command: `Get-MpComputerStatus`
+* Can also look into TaskManager or Powershell to see if Microsoft Defender Antivirus is working (`Get-Process`
+* Different types of file threats: no file activity performed, indirect file activity, files required to operate
+* Microsoft Defender for Endpoint claims they protect against new and emerging threats
 
 ## Query Language and API
+* 
