@@ -32,7 +32,9 @@
 > Voluntary framework that takes existing standards, guidelines, and practices that allow organizations to manage and reduce their cybersecurity risk
 
 ## Detect
-* 
+* This part of the cybersecurity framework ensures that there is timely detection of cybersecurity events -- “Develop and implement appropriate activities to identify the occurrence of a cybersecurity event.”
+* Main categories: anomalies and events, security continuous monitoring, the detection process
+* Example events given by NIST: successful login, user account created, user changed their local group
 
 # NIST 800-53 - Carbon Black documentation for their customers who need or want to utilize this framework
 > [RESOURCE](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/docs/vmwcb-solution-brief-nist-special-publication-800-53.pdf)
