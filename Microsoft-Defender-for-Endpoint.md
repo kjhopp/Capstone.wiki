@@ -20,8 +20,16 @@
 * Can change what you are alerted on based on severity or specific devices on a network
 
 ## Automated Investigation and Remediation
+* There is a feature that can be set up with alerts to automatically remediate different threats in the environment
+* The AI looks at the scope of the event and makes sure that it has been handled and contained
+* There are options to require approval for remediation, approval for non-temp folders remediation, approval for core folder remediation and to remediate threats automatically
+* All of the remediations that were remediated will be under "Automated Investigations" with all the information about the threats 
 
 ## Indicators of Compromise
+* Gives security operations the ability to set indicators for block and detection
+* In Microsoft Defender for Endpoint you can create different indicators that can also work with the automated investigation and remediation tool
+* Microsoft Defender Antivirus also uses IOCs
+* 
 
 ## Grant and Control Access
 
