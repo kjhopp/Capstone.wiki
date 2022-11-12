@@ -29,10 +29,17 @@
 * Gives security operations the ability to set indicators for block and detection
 * In Microsoft Defender for Endpoint you can create different indicators that can also work with the automated investigation and remediation tool
 * Microsoft Defender Antivirus also uses IOCs
-* 
+* You can also import a list of IoCs from outside sources
+* The actions available when creating IoC: allow, audit, warn, block execution, block and remediate
 
 ## Grant and Control Access
+* Assign user access -- either full access and read-only access through Azure Powershell
+* For read and write access: `Add-MsolRoleMember -RoleName "Security Administrator" -RoleMemberEmailAddress "secadmin@Contoso.onmicrosoft.com"`
+* For read-only access: `Add-MsolRoleMember -RoleName "Security Reader" -RoleMemberEmailAddress `"reader@Contoso.onmicrosoft.com"`
+* There is tagging for Role Based Access Control 
+* [Tagging Documentation](https://techcommunity.microsoft.com/t5/microsoft-defender-for-endpoint/how-to-use-tagging-effectively-part-1/ba-p/1964058)
 
 ## Next-Generation Protection
+
 
 ## Query Language and API
