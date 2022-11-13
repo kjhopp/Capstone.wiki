@@ -13,7 +13,6 @@ Welcome to the Capstone wiki!
 * [Test Malware](https://github.com/kjhopp/Capstone/wiki/Test-Malware)
 * [Repeatable Testing Framework ](https://github.com/kjhopp/Capstone/wiki/Repeatable-Testing-Framework)
 * [Microsoft Defender for Endpoint](https://github.com/kjhopp/Capstone/wiki/Microsoft-Defender-for-Endpoint)
-* Carbon Black 
 * [Relevant NIST and Compliance](https://github.com/kjhopp/Capstone/wiki/Relevant-NIST-and-Compliance)
 * [Resources](https://github.com/kjhopp/Capstone/wiki/Resources)
 * [Next Steps](https://github.com/kjhopp/Capstone/wiki/Next-Steps)
