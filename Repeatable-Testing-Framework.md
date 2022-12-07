@@ -20,7 +20,7 @@
 * How long after the malware was executed was the EDR able to detect it?
 * What information was the tool able to gather?
 
-# Situation-Specific Testing
+# Malicous Activity Testing
 
 ## Basic Information
 * Description of scenario
