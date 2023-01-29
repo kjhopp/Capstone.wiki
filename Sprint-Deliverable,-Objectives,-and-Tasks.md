@@ -2,7 +2,7 @@
 **Deliverable Statement**  
 The main goal of this sprint is to set up the environments for testing and ensure that the malware I want to test runs and is executable.   
   
-**Objectives**   
+**Objectives**
 * Create environments
 * Test Malware in Test VM
 * Record which test malware is functional
