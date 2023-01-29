@@ -18,3 +18,4 @@ Welcome to the Capstone wiki!
 * [Next Steps](https://github.com/kjhopp/Capstone/wiki/Next-Steps)
 
 # Capstone Implementation
+* [1.1 Sprint Deliverable, Objectives, and Tasks] 
