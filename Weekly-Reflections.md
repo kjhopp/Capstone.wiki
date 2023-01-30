@@ -1,0 +1,12 @@
+## Sprint 1 - Week 2 Reflection
+**Accomplishments, tasks worked on, tasks completed**  
+> In this sprint I was able to set up my environments and start testing out different malware before I do the official tests next sprint. I also got to review some of the things I did last semester and start to get into the swing of doing Capstone work.   
+  
+**Issues encountered and how you addressed them**  
+> One of the main issues I had during this week was that I lost the licensee to my VMware Workstation Pro and had to find the download link and product key for that. The location of that download changed from OnTheHub to VMware's site.   
+  
+**Skills acquired or strengthened and lessons learned**  
+> Some skills I strengthened this week was finding other solutions to issues I had. Instead of giving up and deciding to just use the regular VMware Workstation, I was able to use my resources to the find the free product key for the Workstation Pro. I also am starting to learn how to test malware and use testing framework along with that.  
+  
+**Thoughts/ideas that may impact the next week of work on your Capstone**  
+> I am still going to stick with my original plan for week 3 of the sprint and basically just get everything set up for the next three sprints and make sure that everything works and hopefully find no big hiccups. 
