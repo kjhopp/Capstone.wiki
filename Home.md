@@ -21,3 +21,5 @@ Welcome to the Capstone wiki!
 * [1.1 Sprint Deliverable, Objectives, and Tasks](https://github.com/kjhopp/Capstone/wiki/Sprint-Deliverable,-Objectives,-and-Tasks#11-sprint-deliverable-objectives-and-tasks) 
 * [Next Steps](https://github.com/kjhopp/Capstone/wiki/Next-Steps)
 * [Abstract Problem and Purpose](https://github.com/kjhopp/Capstone/wiki/Abstract,-Problem,-and-Purpose)
+* [Sprint Deliverables, Objectives, and Tasks](https://github.com/kjhopp/Capstone/wiki/Sprint-Deliverable,-Objectives,-and-Tasks)
+* [Weekly Reflections](https://github.com/kjhopp/Capstone/wiki/Weekly-Reflections)
