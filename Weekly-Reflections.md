@@ -10,3 +10,16 @@
   
 **Thoughts/ideas that may impact the next week of work on your Capstone**  
 > I am still going to stick with my original plan for week 3 of the sprint and basically just get everything set up for the next three sprints and make sure that everything works and hopefully find no big hiccups. 
+
+## Sprint 1 - Week 3 Reflection
+**Accomplishments, tasks worked on, tasks completed**  
+> In this sprint I continued to test out different malware before I do the official tests in the next sprint. I also continued to review some of the things I did last semester and start to plan out what I want from the end results. I am creating a spreadsheet that will allow me to enter in data about each of the different tests performed and easily compare the results. 
+  
+**Issues encountered and how you addressed them**  
+> I luckily had no issues this week testing out malware and other malicious scenarios.    
+  
+**Skills acquired or strengthened and lessons learned**  
+> I am learning how to test out and execute different malware and compare how the antivirus is affecting the process.
+  
+**Thoughts/ideas that may impact the next week of work on your Capstone**  
+> After this week I need to just keep pushing through the testing phase and be as well prepared for the next sprint as possible. 
