@@ -3,7 +3,7 @@
 > In this sprint I was able to set up my environments and start testing out different malware before I do the official tests next sprint. I also got to review some of the things I did last semester and start to get into the swing of doing Capstone work.   
   
 **Issues encountered and how you addressed them**  
-> One of the main issues I had during this week was that I lost the licensee to my VMware Workstation Pro and had to find the download link and product key for that. The location of that download changed from OnTheHub to VMware's site.   
+> One of the main issues I had during this week was that I lost the license to my VMware Workstation Pro and had to find the download link and product key for that. The location of that download changed from OnTheHub to VMware's site.   
   
 **Skills acquired or strengthened and lessons learned**  
 > Some skills I strengthened this week was finding other solutions to issues I had. Instead of giving up and deciding to just use the regular VMware Workstation, I was able to use my resources to the find the free product key for the Workstation Pro. I also am starting to learn how to test malware and use testing framework along with that.  
@@ -23,3 +23,10 @@
   
 **Thoughts/ideas that may impact the next week of work on your Capstone**  
 > After this week I need to just keep pushing through the testing phase and be as well prepared for the next sprint as possible. 
+
+## Sprint 1 - Week 4 Reflection
+**Accomplishments, tasks worked on, tasks completed**  
+> In this week of the sprint I finished up and organized all of the malware in a spreadsheet. Then I recorded the demo video and completed the remaining small things to submit.   
+  
+**Issues encountered and how you addressed them**  
+> One of the main issues was making sure that the malware was intended for testing I also made sure to keep snapshotting the VMs to make sure that I don't have to worry about reconfiguring the environments if something happens.  
