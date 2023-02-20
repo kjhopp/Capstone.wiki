@@ -30,3 +30,10 @@
   
 **Issues encountered and how you addressed them**  
 > One of the main issues was making sure that the malware was intended for testing I also made sure to keep snapshotting the VMs to make sure that I don't have to worry about reconfiguring the environments if something happens.  
+
+## Sprint 1 - Week 5 Reflection
+**Accomplishments, tasks worked on, tasks completed**  
+> In this week of the sprint I installed the Windows Defender sensors on one of my Windows machines and set up a Sophos sensor on my other Windows machine. I have a gameplan this next week to test out my malware and other malicious software this upcoming week.  
+  
+**Issues encountered and how you addressed them**  
+> One of the main issues was figuring out how to install the sensors on the VMs since I haven't done that before. Another issue was remembering what password and email I used for each of the trials I have been using. Once I was familiar with the Microsoft Defneder for Endpoint it made my other installation of Sophos a lot easier since they are very similar.
