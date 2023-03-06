@@ -44,3 +44,10 @@
   
 **Issues encountered and how you addressed them**  
 > One issue I ran into was that I forgot to do a snapshot for one of my VMs, but luckily nothing too big happened that required me to create another VM in place of it. 
+
+## Sprint 2 - Week 6 Reflection
+**Accomplishments, tasks worked on, tasks completed**  
+> In this week I got back from a flight Monday night and then got straight to work on Capstone. I tested out what I wanted to for the Windows AV and collected the related screenshots and information from that. I was also able to edit what I wanted to collect and narrow down some of my malware testings to not have repeated results. 
+  
+**Issues encountered and how you addressed them**  
+> This week I ran into an issue of getting logged out of my Windows account due to me getting a new phone and not being able to get back into Microsoft Authenticator which requires a code from Microsoft Authenticator to log back into. This happened halfway through this week, and I was talking with Microsoft trying to get access back, but I realized I needed to set up a new account, which I did not have time to complete and get testing done with the remaining days of the sprint. So, now that I have that all sorted out my plan is to get that testing done before spring break. Then I also ran into the issue with Sophos at the beginning of this week and have been trying to troubleshoot getting the agents on there. I had an issue where I couldn't turn off tamper protection because I need permission from the administrator, but I am the administrator on the network so it was creating an issue. But after looking online and trying somethings to help find a solution I decided I am going to test CrowdStrike Falcon instead of Sophos. 
