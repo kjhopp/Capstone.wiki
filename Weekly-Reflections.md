@@ -52,3 +52,10 @@
   
 **Issues encountered and how you addressed them**  
 > This week I ran into an issue of getting logged out of my Windows account due to me getting a new phone and not being able to get back into Microsoft Authenticator which requires a code from Microsoft Authenticator to log back into. This happened halfway through this week, and I was talking with Microsoft trying to get access back, but I realized I needed to set up a new account, which I did not have time to complete and get testing done with the remaining days of the sprint. So, now that I have that all sorted out my plan is to get that testing done before spring break. Then I also ran into the issue with Sophos at the beginning of this week and have been trying to troubleshoot getting the agents on there. I had an issue where I couldn't turn off tamper protection because I need permission from the administrator, but I am the administrator on the network so it was creating an issue. But after looking online and trying somethings to help find a solution I decided I am going to test CrowdStrike Falcon instead of Sophos. 
+
+## Sprint 3 - Week 9 Reflection
+**Accomplishments, tasks worked on, tasks completed**  
+> The past few weeks over break and during this week I continued to test malware and capture results. I have gathered enough data to start doing research this next week of the sprint but I am allowing myself more time the last week of the sprint to capture any other data from the solutions as I can or maybe look at other solutions. 
+  
+**Issues encountered and how you addressed them**  
+> I actually did not run into any technical errors this week with my VM or with the solutions. The only issue that I had was making sure that I worked on this project over spring break, which I was able to do but not as much as I would have liked to.
