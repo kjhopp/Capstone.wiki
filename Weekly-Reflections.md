@@ -59,3 +59,11 @@
   
 **Issues encountered and how you addressed them**  
 > I actually did not run into any technical errors this week with my VM or with the solutions. The only issue that I had was making sure that I worked on this project over spring break, which I was able to do but not as much as I would have liked to.
+
+## Sprint 3 - Week 9 Reflection
+**Accomplishments, tasks worked on, tasks completed**  
+> I have captured all of the data I wanted this week and decided to scrap testing CrowdStrike and instead am testing ESET since it is a lot more different than the other two softwares. 
+  
+**Issues encountered and how you addressed them**  
+> I ran out of disk space on my laptop, but I have an external hard drive that I transferred the data to and that took a little bit more of extra time than I wanted to and become a very long ordeal. Another obstacle I faced this week was that I was working on the technical challenge for my CrowdStrike interview and I had to divert a little bit of my attention to that during this week. 
+
