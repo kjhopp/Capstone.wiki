@@ -32,4 +32,4 @@ source: [Microsoft Support](https://support.microsoft.com/en-us/windows/stay-pro
 * [Training for Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/microsoft-365/security/defender/?view=o365-worldwide)
 
 
-# Carbon Black Endpoint Protection
+# ESET
