@@ -19,3 +19,14 @@ In this sprint my goal is to install the EDR and AV on two separate environments
 * Organize information gathered
 
 > [**Project Board**](https://github.com/users/kjhopp/projects/3)
+
+# 1.1 Sprint Deliverable, Objectives, and Tasks
+**Deliverable Statement**  
+The main goal of this sprint is to collect any last pieces of data on these EDR solutions before the licenses expire and before I create my final formal report and presentation.
+  
+**Objectives**
+* Complete final tests
+* Organize Data & Screenshots
+* Test/Research ESET
+
+> [**Project Board**](https://github.com/users/kjhopp/projects/4)
