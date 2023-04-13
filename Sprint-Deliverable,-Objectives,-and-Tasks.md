@@ -30,3 +30,13 @@ The main goal of this sprint is to collect any last pieces of data on these EDR 
 * Test/Research ESET
 
 > [**Project Board**](https://github.com/users/kjhopp/projects/4)
+
+# 3.1 Sprint Deliverable, Objectives, and Tasks
+**Deliverable Statement**  
+The main goal of this sprint is to complete the final report and get a poster done for the final capstone presentation on April 22nd. This should be the completed capstone. 
+**Objectives**
+* Complete Final Report
+* Create Poster
+* Finalize Everything & Submit
+
+> [**Project Board**](https://github.com/users/kjhopp/projects/5)
