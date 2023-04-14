@@ -24,4 +24,4 @@ Welcome to the Capstone wiki!
 * [Weekly Reflections](https://github.com/kjhopp/Capstone/wiki/Weekly-Reflections)
 * [Testing Each Software's Detection](https://docs.google.com/spreadsheets/d/19ajbMfbcYXRM5fsVsAqKTBVFQl8ptDioBTbUft4elgg/edit?usp=sharing)
 * [Report]()
-* [Poster]()
+* [Poster](file:///C:/Users/kjhop/Downloads/KatieHopkinsCapstonePoster.pdf)
