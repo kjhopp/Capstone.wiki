@@ -67,9 +67,16 @@
 **Issues encountered and how you addressed them**  
 > I ran out of disk space on my laptop, but I have an external hard drive that I transferred the data to and that took a little bit more of extra time than I wanted to and become a very long ordeal. Another obstacle I faced this week was that I was working on the technical challenge for my CrowdStrike interview and I had to divert a little bit of my attention to that during this week. 
 
-## Sprint 3 - Week 11 Reflection
+## Sprint 4 - Week 11 Reflection
 **Accomplishments, tasks worked on, tasks completed**  
 > I continued to work on my final report and complete some analysis. I also got a draft of my poster done for the capstone presentation next weekend. I used Canva to make the poster and plan to send it over for printing on Monday. 
   
 **Issues encountered and how you addressed them**  
 > This was a nice week where I didn't encounter any issues other than having a busy weekend coming up. I decided to get a majority of my work done Tuesday and Wednesday so I don't have as much work on the weekend. 
+
+## Sprint 4 - Week 12 Reflection
+**Accomplishments, tasks worked on, tasks completed**  
+> Got poster printed, while working on report and cleaning and editing it. Getting ready to talk about the project during the Capstone presentations this Saturday. Doing all the last finishing touches
+  
+**Issues encountered and how you addressed them**  
+> This was a nice week where I didn't encounter any issues. 
