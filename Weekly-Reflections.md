@@ -80,3 +80,10 @@
   
 **Issues encountered and how you addressed them**  
 > This was a nice week where I didn't encounter any issues. 
+
+## Sprint 4 - Week 12 Reflection
+**Accomplishments, tasks worked on, tasks completed**  
+> Finished editing my report, completed the capstone poster session, and got to see everyone else's capstone in ITS. Final week of working on everything. 
+  
+**Issues encountered and how you addressed them**  
+> This was a nice week where I didn't encounter any issues and completed my project. 
